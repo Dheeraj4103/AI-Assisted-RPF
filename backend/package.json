@@ -1,0 +1,40 @@
+{
+  "name": "rfp-backend",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "description": "AI-powered RFP Management System Backend",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "seed": "ts-node src/seed.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "RFP",
+    "AI",
+    "Evaluation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.0",
+    "nodemailer": "^6.9.7",
+    "ts-node": "^10.9.2",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/mongoose": "^5.11.97",
+    "@types/node": "^24.10.1",
+    "@types/nodemailer": "^6.4.14",
+    "@types/uuid": "^11.0.0",
+    "dotenv": "^17.2.3",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
